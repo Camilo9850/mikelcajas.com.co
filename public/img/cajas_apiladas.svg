@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e53e3e" />
+      <stop offset="1" stop-color="#ffd600" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="600" height="600" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#e53e3e" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="600" height="600" rx="40" fill="url(#bgGradient)" />
+  <rect x="30" y="30" width="540" height="540" rx="32" fill="#fff" filter="url(#shadow)" />
+  <!-- Icono de cajas apiladas -->
+  <g>
+    <rect x="180" y="340" width="120" height="80" rx="14" fill="#ffd600" stroke="#e53e3e" stroke-width="5" />
+    <rect x="300" y="340" width="120" height="80" rx="14" fill="#e53e3e" stroke="#ffd600" stroke-width="5" />
+    <rect x="240" y="260" width="120" height="80" rx="14" fill="#ffd600" stroke="#e53e3e" stroke-width="5" />
+    <!-- Líneas de tapa -->
+    <line x1="180" y1="340" x2="300" y2="340" stroke="#e53e3e" stroke-width="3" />
+    <line x1="300" y1="340" x2="420" y2="340" stroke="#ffd600" stroke-width="3" />
+    <line x1="240" y1="260" x2="360" y2="260" stroke="#e53e3e" stroke-width="3" />
+  </g>
+  <!-- Texto -->
+  <text x="300" y="470" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="44" font-weight="bold" fill="#e53e3e">Empaques de Cartón</text>
+</svg>

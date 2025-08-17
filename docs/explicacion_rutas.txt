@@ -1,0 +1,52 @@
+Explicación de las rutas principales, controladores y entidades
+
+1. /chat (GET)
+   - Vista: web/chat.blade.php
+   - Muestra la interfaz del chatbot.
+
+2. /chatgpt (POST)
+   - Controlador: OpenAIController@chat
+   - Entidad: Producto
+   - Recibe mensajes, responde con menú y ayuda avanzada.
+
+3. /chatbot (POST)
+   - Controlador: ChatBotController@respond
+   - Entidades: Sucursal, Categoria, Producto
+   - Responde automáticamente según palabras clave.
+
+4. /Tienda (GET)
+   - Controlador: ControladorWebTienda@index
+   - Entidades: Producto, Categoria, Sucursal
+   - Muestra productos, filtra por categoría.
+
+5. /tienda/insertar (POST)
+   - Controlador: ControladorWebTienda@insertar
+   - Entidad: Carrito
+   - Agrega productos al carrito.
+
+6. /producto/ver/{id} (GET)
+   - Controlador: ControladorWebProducto@ver
+   - Entidad: Producto
+   - Muestra el detalle de un producto.
+
+7. /contacto (GET/POST)
+   - Controlador: ControladorWebContacto@index, enviar
+   - Entidad: Contacto
+   - Muestra formulario y envía mensajes de contacto.
+
+8. /blog (GET)
+   - Controlador: BlogController@index
+   - Entidad: Blog
+   - Muestra las entradas del blog.
+
+9. /carrito (GET)
+   - Controlador: ControladorWebCarrito@index
+   - Entidad: Carrito
+   - Muestra el carrito de compras.
+
+10. /login, /registrarse, /mi-cuenta, /nosotros, etc.
+    - Controladores y entidades correspondientes para cada módulo.
+    - Permiten autenticación, registro, gestión de cuenta y más.
+
+Resumen:
+Cada ruta está asociada a un controlador que maneja la lógica y a una entidad que representa los datos. Las vistas muestran la información al usuario. Puedes consultar el archivo routes/web.php para ver todas las rutas disponibles.

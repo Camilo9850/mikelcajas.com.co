@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="600" rx="40" fill="#f4f4f4" />
+  <!-- Edificio minimalista gris -->
+  <g>
+    <rect x="170" y="220" width="260" height="200" rx="24" fill="#d1d5db" stroke="#333" stroke-width="6" />
+    <rect x="220" y="180" width="160" height="60" rx="14" fill="#333" stroke="#d1d5db" stroke-width="4" />
+    <!-- Ventanas -->
+    <rect x="200" y="260" width="40" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="2" />
+    <rect x="260" y="260" width="40" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="2" />
+    <rect x="320" y="260" width="40" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="2" />
+    <rect x="380" y="260" width="40" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="2" />
+    <rect x="200" y="320" width="40" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="2" />
+    <rect x="260" y="320" width="40" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="2" />
+    <rect x="320" y="320" width="40" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="2" />
+    <rect x="380" y="320" width="40" height="40" rx="6" fill="#fff" stroke="#333" stroke-width="2" />
+    <!-- Puerta -->
+    <rect x="290" y="370" width="60" height="50" rx="8" fill="#333" stroke="#d1d5db" stroke-width="2" />
+  </g>
+  <!-- Texto -->
+  <text x="300" y="470" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="44" font-weight="bold" fill="#333">Empresa</text>
+</svg>

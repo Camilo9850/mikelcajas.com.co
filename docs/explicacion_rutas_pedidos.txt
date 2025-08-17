@@ -1,0 +1,97 @@
+# Explicación detallada de las rutas de pedidos en Laravel
+
+## 1. Definición de rutas en `routes/web.php`
+
+Laravel permite definir rutas y asignarles un nombre para usarlas fácilmente en las vistas y controladores. Para el módulo de pedidos, se definieron las siguientes rutas:
+
+### a) Listar pedidos
+```php
+Route::get('/admin/pedidos', [ControladorPedido::class, 'listar'])->name('pedidos.listar');
+```
+- **URL:** `/admin/pedidos`
+- **Controlador:** `ControladorPedido@listar`
+- **Nombre de ruta:** `pedidos.listar`
+- **Función:** Muestra la lista de todos los pedidos.
+
+### b) Formulario para nuevo pedido
+```php
+Route::get('/admin/pedido/nuevo', [ControladorPedido::class, 'nuevo'])->name('pedidos.nuevo');
+```
+- **URL:** `/admin/pedido/nuevo`
+- **Controlador:** `ControladorPedido@nuevo`
+- **Nombre de ruta:** `pedidos.nuevo`
+- **Función:** Muestra el formulario para crear un nuevo pedido.
+
+### c) Guardar pedido nuevo
+```php
+Route::post('/admin/pedido/guardar', [ControladorPedido::class, 'guardar'])->name('pedidos.guardar');
+```
+- **URL:** `/admin/pedido/guardar`
+- **Controlador:** `ControladorPedido@guardar`
+- **Nombre de ruta:** `pedidos.guardar`
+- **Función:** Procesa el formulario y guarda el nuevo pedido en la base de datos.
+
+### d) Formulario para editar pedido
+```php
+Route::get('/admin/pedido/{id}/editar', [ControladorPedido::class, 'editar'])->name('pedidos.editar');
+```
+- **URL:** `/admin/pedido/{id}/editar`
+- **Controlador:** `ControladorPedido@editar`
+- **Nombre de ruta:** `pedidos.editar`
+- **Función:** Muestra el formulario para editar un pedido existente.
+
+### e) Actualizar pedido existente
+```php
+Route::post('/admin/pedido/{id}/actualizar', [ControladorPedido::class, 'actualizar'])->name('pedidos.actualizar');
+```
+- **URL:** `/admin/pedido/{id}/actualizar`
+- **Controlador:** `ControladorPedido@actualizar`
+- **Nombre de ruta:** `pedidos.actualizar`
+- **Función:** Procesa el formulario de edición y actualiza el pedido en la base de datos.
+
+## 2. Uso de los nombres de ruta en Blade
+
+En las vistas Blade, se usan los nombres de ruta para generar URLs dinámicas. Ejemplo:
+```blade
+<a href="{{ route('pedidos.listar') }}">Volver a la lista</a>
+<form action="{{ route('pedidos.actualizar', $pedido->idpedido) }}" method="POST">
+    @csrf
+    <!-- campos -->
+</form>
+```
+Esto permite que si la URL cambia en el futuro, solo se modifica en `web.php` y no en todas las vistas.
+
+## 3. Proceso completo de pedidos
+
+### a) Listar pedidos
+- El usuario accede a `/admin/pedidos`.
+- El controlador `listar` obtiene los pedidos y los muestra en la vista `pedido-listar.blade.php`.
+
+### b) Crear nuevo pedido
+- El usuario accede a `/admin/pedido/nuevo`.
+- El controlador `nuevo` muestra el formulario en `pedido-nuevo.blade.php`.
+- Al enviar el formulario, se hace POST a `/admin/pedido/guardar`.
+- El controlador `guardar` valida y guarda el pedido.
+- Se redirige a la lista de pedidos.
+
+### c) Editar pedido
+- El usuario accede a `/admin/pedido/{id}/editar`.
+- El controlador `editar` carga los datos y muestra el formulario en `pedido-editar.blade.php`.
+- Al guardar, se hace POST a `/admin/pedido/{id}/actualizar` vía AJAX.
+- El controlador `actualizar` valida y actualiza el pedido.
+- Se muestra un modal de éxito y se redirige a la lista.
+
+## 4. Ventajas de usar nombres de ruta
+- Evita errores por cambios de URL.
+- Hace el código más legible y mantenible.
+- Permite redirecciones y enlaces dinámicos.
+
+## 5. Resumen de nombres usados
+- `pedidos.listar` → lista de pedidos
+- `pedidos.nuevo` → formulario nuevo pedido
+- `pedidos.guardar` → guardar nuevo pedido
+- `pedidos.editar` → formulario editar pedido
+- `pedidos.actualizar` → actualizar pedido
+
+---
+Si necesitas ver ejemplos de código o el flujo en los controladores, avísame y te lo detallo.

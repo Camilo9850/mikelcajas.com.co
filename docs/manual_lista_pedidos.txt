@@ -1,0 +1,35 @@
+Manual: Cómo se muestran los datos y funciones en la vista de lista de pedidos
+
+1. Origen de los datos:
+- Los pedidos se obtienen usando el método obtenerFiltrado() de la entidad Pedido.
+- Este método realiza una consulta SQL con JOIN a la tabla clientes y estado_pedidos, devolviendo el nombre del cliente y el nombre del estado.
+
+2. Controlador:
+- El método listar del ControladorPedido recibe los filtros del formulario y los pasa como parámetros a obtenerFiltrado().
+- El resultado se envía a la vista como la variable $pedidos.
+
+3. Vista (pedido-listar.blade.php):
+- Se muestra una tabla con columnas: ID, Número, Cliente, Fecha, Total, Estado, Acciones.
+- El estado se muestra usando {{ ucfirst($pedido->estado ?? 'Sin estado') }} para mostrar el nombre del estado textual.
+- La fecha se muestra con {{ $pedido->fecha_pedido }}.
+- El total se muestra con formato de miles usando number_format.
+- El nombre del cliente se muestra con {{ $pedido->cliente_nombre }} si está disponible.
+- Las acciones incluyen botones para editar y eliminar el pedido.
+
+4. Funciones y lógica:
+- El filtro de estado en el formulario permite buscar pedidos por estado textual.
+- La eliminación de pedidos se realiza por AJAX y recarga la página al terminar.
+- La paginación nativa de Laravel se eliminó porque obtenerFiltrado() retorna un array simple.
+- Se corrigieron errores de propiedades no definidas y se ajustó la consulta para que siempre se muestre el nombre del estado.
+
+5. Errores corregidos:
+- Se cambió la consulta para mostrar el nombre del estado en vez del ID.
+- Se corrigió la vista para usar fecha_pedido en vez de fecha.
+- Se eliminaron las llamadas a links() para evitar errores de paginación.
+- Se ajustó la lógica de la columna Estado para mostrar siempre el nombre textual.
+
+6. Recomendaciones:
+- Si se requiere paginación, implementar manualmente en la consulta y la vista.
+- Limpiar la caché de vistas si se realizan cambios y no se reflejan.
+
+Fin del manual.

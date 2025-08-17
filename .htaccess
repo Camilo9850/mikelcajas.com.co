@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Handle Angular and Vue.js router
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]
+
+# Force Apache to use the XAMPP PHP
+Action application/x-httpd-php /opt/lampp/bin/php-cgi

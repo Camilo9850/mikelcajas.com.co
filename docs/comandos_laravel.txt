@@ -1,0 +1,27 @@
+Comandos útiles de Laravel y Composer
+
+1. composer install
+   Instala todas las dependencias del proyecto definidas en composer.json.
+
+2. composer require laravel/tinker
+   Instala Laravel Tinker, una consola interactiva para ejecutar código PHP y consultar la base de datos.
+
+3. php artisan serve
+   Inicia el servidor de desarrollo de Laravel en http://localhost:8000.
+
+4. php artisan test
+   Ejecuta todas las pruebas automáticas del proyecto para verificar el funcionamiento del código.
+
+5. php artisan tinker
+   Abre la consola interactiva Tinker para ejecutar código PHP directamente en el contexto de la aplicación.
+
+6. composer audit
+   Escanea las dependencias en busca de vulnerabilidades de seguridad.
+
+7. composer fund
+   Muestra información sobre los paquetes que aceptan donaciones.
+
+Ubicación del archivo:
+El archivo de comandos está en:
+docs/comandos_laravel.txt
+dentro de la carpeta principal de tu proyecto Laravel.

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e53e3e" />
+      <stop offset="1" stop-color="#ffd600" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="600" height="600" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#e53e3e" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="600" height="600" rx="40" fill="url(#bgGradient)" />
+  <rect x="30" y="30" width="540" height="540" rx="32" fill="#fff" filter="url(#shadow)" />
+  <!-- Logo M centrado -->
+  <text x="300" y="340" text-anchor="middle" font-family="Oswald, Montserrat, Arial, sans-serif" font-size="260" font-weight="bold" fill="#e53e3e" stroke="#e53e3e" stroke-width="2">M</text>
+  <!-- Sombra decorativa para el logo -->
+  <text x="305" y="345" text-anchor="middle" font-family="Oswald, Montserrat, Arial, sans-serif" font-size="260" font-weight="bold" fill="#ffd600" opacity="0.18">M</text>
+</svg>

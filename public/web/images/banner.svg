@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1920" height="600" viewBox="0 0 1920 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e53e3e" />
+      <stop offset="1" stop-color="#ffd600" />
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="600" fill="url(#bgGradient)" />
+  <!-- Caja Icono -->
+  <g>
+    <rect x="860" y="200" width="200" height="120" rx="20" fill="#fff" stroke="#e53e3e" stroke-width="8" />
+    <rect x="880" y="220" width="160" height="80" rx="12" fill="#ffd600" stroke="#e53e3e" stroke-width="4" />
+    <rect x="900" y="240" width="120" height="40" rx="8" fill="#fff" stroke="#e53e3e" stroke-width="2" />
+  </g>
+  <!-- Texto principal -->
+  <text x="960" y="370" text-anchor="middle" font-family="Oswald, Montserrat, Arial, sans-serif" font-size="72" font-weight="bold" fill="#e53e3e" stroke="#fff" stroke-width="2">Mikelcajas</text>
+  <text x="960" y="430" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="38" font-weight="500" fill="#fff">Soluciones en Empaques</text>
+</svg>

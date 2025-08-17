@@ -1,0 +1,30 @@
+Explicación de la funcionalidad de la tienda (filtrado por categoría)
+
+1. Ruta:
+La ruta principal para la tienda es:
+GET /Tienda
+Esta ruta apunta al método index del controlador ControladorWebTienda. Recibe parámetros por GET, como id_categoria, para filtrar los productos por categoría.
+
+2. Controlador:
+Archivo: app/Http/Controllers/ControladorWebTienda.php
+Método: index(Request $request)
+- Recibe el parámetro id_categoria desde la URL.
+- Si se recibe un id_categoria distinto de 'todos', llama a Producto::obtenerPorCategoria($idCategoria) para obtener solo los productos de esa categoría.
+- Si no se recibe id_categoria, muestra todos los productos.
+- Obtiene también todas las categorías y sucursales para mostrar en la vista.
+- Retorna la vista web/tienda.blade.php con los datos filtrados.
+
+3. Entidad:
+Archivo: app/Entidades/Producto.php
+Método: obtenerPorCategoria($idcategoria)
+- Realiza una consulta SQL para obtener todos los productos activos que pertenecen a la categoría indicada.
+- Devuelve la lista de productos filtrados por la categoría.
+
+4. Vista:
+Archivo: resources/views/web/tienda.blade.php
+- Muestra los botones de filtro de categoría y el catálogo de productos.
+- Cuando el usuario selecciona una categoría, se envía el id_categoria por GET y se recarga la página mostrando solo los productos de esa categoría.
+- Recorre la variable $aProductos para mostrar cada producto filtrado.
+
+Resumen:
+El usuario puede filtrar los productos por categoría desde la tienda. La ruta envía el parámetro al controlador, que consulta la entidad Producto y retorna la vista con los productos filtrados.
